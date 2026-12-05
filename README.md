@@ -35,8 +35,6 @@
     - [Expeditions](https://shirha.github.io/expedition/)
     - [The Fade](https://shirha.github.io/fade/)
       - [GGF's Planet Radius Calculator](https://shirha.github.io/expedition/ggf's_planet_radius_calculator.html)
-      - [Glyphs Detector](https://shirha.github.io/expedition/es6/index.html)
-        - [Docs](https://shirha.github.io/expedition/es6/appdoc.html)
     - [Blueprints](https://shirha.github.io/blueprints/)
     - [Travellers](https://shirha.github.io/travellers)
     - [Two Glyphs](https://shirha.github.io/expedition/Two%20Glyphs.html)
@@ -57,6 +55,9 @@
 [Skyrim Wabbajack](https://shirha.github.io/Modlists)
 
 <!--
+      - [Glyphs Detector](https://shirha.github.io/expedition/es6/index.html)
+        - [Docs](https://shirha.github.io/expedition/es6/appdoc.html)
+
         -  [Docs](https://shirha.github.io/expedition/es6/appdoc.html) [1](https://shirha.github.io/expedition/es6/i/1.jpg) [2](https://shirha.github.io/expedition/es6/i/2.jpg) [3](https://shirha.github.io/expedition/es6/i/3.jpg)
 [Amenni-Akr // Tasburyd W46](https://shirha.github.io/expedition/slideshow1.html?index=26)
 - [Bitcoin Value Proposition](https://shirha.github.io/economy/bitcoin_value_proposition.png)
