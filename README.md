@@ -27,7 +27,7 @@
 
 [Forge of Empires todo](https://shirha.github.io/foe-todo/)
 
-[Starfield Digipick Solver](https://shirha.github.io/digipick/)<br>
+[Starfield Digipick Solver](https://shirha.github.io/digipick/)- [Doc](https://shirha.github.io/digipick/code-doc.md)<br>
     - [Skills Tracker](https://shirha.github.io/digipick/skills.html)
     
 * NMS
