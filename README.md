@@ -2,7 +2,8 @@
 
 [Cantonese Dictionary](https://shirha.github.io/cantonese/)
 
-[Freecell](http://shirha.github.io/freecell) - [mobile](http://shirha.github.io/freecell/deal.html)
+[Freecell](http://shirha.github.io/freecell) 
+    - [mobile](http://shirha.github.io/freecell/deal.html)
 
 [Emoji](https://shirha.github.io/emoji/)
 
